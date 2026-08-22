@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitación para Ale 🐱</title>
+<style>
+body{margin:0;font-family:Segoe UI,sans-serif;background:#101820;color:white;display:flex;justify-content:center;align-items:center;min-height:100vh}
+.card{background:#182735;width:90%;max-width:420px;padding:25px;border-radius:25px;box-shadow:0 0 30px #000;text-align:center}
+.cat{font-size:70px;animation:saltar 2s infinite}
+@keyframes saltar{50%{transform:translateY(-15px)}}
+h1{color:#ffd166}p{color:#ddd}
+select,input,textarea{width:100%;padding:12px;margin:8px 0;border-radius:12px;border:none;font-size:16px}
+button{width:100%;padding:15px;margin-top:15px;background:#06d6a0;border:none;border-radius:15px;font-size:18px;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="cat">🐱</div>
+<h1>Ale 💛</h1>
+<p>Tengo una invitación especial para ti... Un gatito me dijo que quizás aceptarías una salida conmigo 🐾</p>
+
+<select id="plan">
+<option>Café y conversar ☕</option>
+<option>Ir al cine 🎬</option>
+<option>Salir a comer 🍕</option>
+<option>Paseo y fotos 📸</option>
+<option>Una aventura sorpresa 🌎</option>
+</select>
+
+<input type="date" id="dia">
+<input type="time" id="hora">
+<textarea id="mensaje" placeholder="Escribe algo bonito... 🐱"></textarea>
+
+<button onclick="enviar()">Aceptar invitación 🐱✨</button>
+</div>
+
+<script>
+function enviar(){
+let texto="Hola Wilmer 🐱✨ Soy Ale.%0A%0AAcepto la invitación 💛%0A%0A🐾 Plan: "+
+document.getElementById("plan").value+
+"%0A📅 Día: "+document.getElementById("dia").value+
+"%0A⏰ Hora: "+document.getElementById("hora").value+
+"%0A💬 Mensaje: "+document.getElementById("mensaje").value;
+
+window.open("https://wa.me/5930993535293?text="+texto,"_blank");
+}
+</script>
+</body>
+</html>
